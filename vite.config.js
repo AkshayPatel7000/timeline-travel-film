@@ -10,7 +10,7 @@ const CSP = [
 const csp = { name: 'csp', apply: 'build', transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' }] };
 
 export default defineConfig({
-  base: './',                                  // works at a domain root or in a subfolder
+  base: '/',
   plugins: [react(), csp],
   build: { chunkSizeWarningLimit: 1500 },      // MapLibre is large and loads only when Days needs it
   test: { environment: 'jsdom' },
